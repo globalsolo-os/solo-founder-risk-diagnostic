@@ -219,4 +219,4 @@ Revenue bands ordered low → high:
 
 ## Source
 
-These rules mirror the deterministic free-tier scoring from Global Solo's production `risk-check-engine.ts` (v1, frozen 2026-05-12). The full paid diagnostic at https://www.globalsolo.global/diagnostic uses a richer 45-signal model (`signal-mapper-v2.ts` + `scoring-engine.ts`) plus cross-axis narrative analysis. The 7-question / 4-axis surface here is the maximum that can be expressed deterministically from minimal input.
+These rules mirror the deterministic free-tier scoring from Global Solo's production `risk-check-engine.ts` (v1, frozen 2026-05-12). The full Free Diagnostic at https://www.globalsolo.global/chat uses a richer 45-signal model (`signal-mapper-v2.ts` + `scoring-engine.ts`) plus cross-axis narrative analysis. The 7-question / 4-axis surface here is the maximum that can be expressed deterministically from minimal input.

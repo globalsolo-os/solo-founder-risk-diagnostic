@@ -102,4 +102,4 @@ A single composite "risk score" hides which axis is actually broken. Four axes f
 
 - Production Global Solo guides on each axis: https://www.globalsolo.global/guides
 - Free risk check (web UI version of this same engine): https://www.globalsolo.global/tools/risk-check
-- Paid META Diagnostic ($99): https://www.globalsolo.global/diagnostic
+- Free Diagnostic (full version): https://www.globalsolo.global/chat

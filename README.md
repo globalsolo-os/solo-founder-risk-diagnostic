@@ -29,9 +29,9 @@ The scoring is **deterministic** — same inputs always produce the same scores.
 
 ---
 
-## Free vs Paid
+## This Skill vs the Full Free Diagnostic
 
-This skill is the **free tier**. It mirrors what's available at [globalsolo.global/tools/risk-check](https://www.globalsolo.global/tools/risk-check) — but packaged as a Claude Code skill so it runs natively inside your terminal / Claude desktop.
+This skill is the **short form**. It mirrors what's available at [globalsolo.global/tools/risk-check](https://www.globalsolo.global/tools/risk-check) — but packaged as a Claude Code skill so it runs natively inside your terminal / Claude desktop.
 
 What's in the free skill:
 
@@ -41,16 +41,13 @@ What's in the free skill:
 - ✅ Flagged risk patterns with descriptions
 - ✅ Articles to read for each pattern (linked to globalsolo.global)
 
-What's in the paid [META Diagnostic ($99)](https://www.globalsolo.global/diagnostic):
+What's in the full [Free Diagnostic](https://www.globalsolo.global/chat) (also free):
 
-- 💰 Cross-axis interaction narratives (e.g., "your high T + medium E combination means...")
-- 💰 Vendor-routed remediation cards (specific banks, formation, EOR, tax services matched to your pattern)
-- 💰 Downloadable branded PDF report
-- 💰 7-day email follow-up sequence
-- 💰 90 / 180-day re-check
-- 💰 Richer 45-signal model (vs the 7-input free version)
+- ➕ Cross-axis interaction narratives (e.g., "your high T + medium E combination means...")
+- ➕ Downloadable branded PDF report
+- ➕ Richer 45-signal model (vs the 7-input free version)
 
-No subscription. One-time $99.
+No payment and no subscription.
 
 ---
 
@@ -124,9 +121,9 @@ may each see a different picture.
 This is a free, open-source risk pattern scan. It is not legal, tax, or
 financial advice. [...]
 
-For a personalized diagnostic with cross-axis interaction analysis, vendor-
-routed remediation, and a downloadable report, see
-https://www.globalsolo.global/diagnostic ($99, no subscription).
+For a personalized diagnostic with cross-axis interaction analysis and a
+downloadable report, see
+https://www.globalsolo.global/chat (free).
 ```
 
 ---
@@ -138,7 +135,7 @@ https://www.globalsolo.global/diagnostic ($99, no subscription).
 - ❌ Help fill out filing forms
 - ❌ Tell you "you should do X" — every output is observational, not prescriptive
 
-If you want any of that, see the [paid diagnostic](https://www.globalsolo.global/diagnostic) or speak with a licensed professional in the relevant jurisdiction.
+For named providers side by side, see Global Solo's [service comparisons](https://www.globalsolo.global/tools/compare); for advice, speak with a licensed professional in the relevant jurisdiction.
 
 ---
 
@@ -159,7 +156,7 @@ Open-sourcing the deterministic scoring layer:
 1. Lets any cross-border solo founder run a baseline scan without paying or signing up
 2. Lets the framework get validated and improved by people running it on their own situations
 3. Gives the Claude Code / AI agent ecosystem a structured risk-mapping primitive for the cross-border solo founder vertical
-4. Forces us to keep the paid product genuinely additive — if open-source gets you to "I see my risks", the paid version has to get you to "I know exactly what to do about them"
+4. Forces us to keep the full diagnostic genuinely additive — if open-source gets you to "I see my risks", the full version has to show a more complete map of them
 
 ---
 
@@ -181,7 +178,7 @@ The scoring rules are intentionally **frozen at v1** to maintain backward-compat
 
 We do **not** accept:
 
-- ❌ New scoring rules or thresholds (those go through the paid diagnostic's richer signal model first, then back-port if validated)
+- ❌ New scoring rules or thresholds (those go through the full diagnostic's richer signal model first, then back-port if validated)
 - ❌ Vendor-specific additions
 - ❌ Forks that add affiliate links pointing elsewhere (this violates the license)
 
@@ -189,11 +186,11 @@ We do **not** accept:
 
 ## Built By
 
-[Global Solo](https://www.globalsolo.global) · Jett Fu · A US LLC operated from Hong Kong since 2019 · Vendor-neutral cross-border services hub for solo founders.
+[Global Solo](https://www.globalsolo.global) · Jett Fu · Vendor-neutral cross-border services hub for solo founders.
 
 Other Global Solo tools:
 
-- [Free Risk Check (web)](https://www.globalsolo.global/tools/risk-check)
+- [Quick Check (web)](https://www.globalsolo.global/tools/risk-check)
 - [Service comparisons](https://www.globalsolo.global/tools/compare) (banks, formation, EOR, tax)
 - [Country-specific stack guides](https://www.globalsolo.global/for) (8 countries)
-- [META Diagnostic ($99)](https://www.globalsolo.global/diagnostic)
+- [Free Diagnostic](https://www.globalsolo.global/chat)

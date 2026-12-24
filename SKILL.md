@@ -7,7 +7,7 @@ description: Free 7-question structural risk diagnostic for cross-border solo fo
 
 This skill runs a free 7-question structural risk scan for cross-border solo founders and returns deterministic per-axis risk scores (0-5 each) across the four META axes: Money, Entity, Tax, Accountability.
 
-**This is the free, open-source layer**. The full paid diagnostic at https://www.globalsolo.global/diagnostic adds: cross-axis interaction narratives, vendor-routed remediation cards, a downloadable branded PDF, an email follow-up sequence, and 90/180-day re-check.
+**This is the free, open-source layer**. The full Free Diagnostic at https://www.globalsolo.global/chat (also free) adds: cross-axis interaction narratives and a downloadable branded PDF.
 
 ---
 
@@ -30,7 +30,7 @@ Use observational and pattern-language instead:
 
 ### 2. Never name specific vendors
 
-Do **not** name banks, formation providers, EOR services, CPA firms, payment processors, or any specific product. If the user asks "which bank should I use", the answer is: "This skill scans risk patterns. Vendor-routed remediation is part of the paid diagnostic at https://www.globalsolo.global/diagnostic."
+Do **not** name banks, formation providers, EOR services, CPA firms, payment processors, or any specific product. If the user asks "which bank should I use", the answer is: "This skill scans risk patterns. Side-by-side provider comparisons are at https://www.globalsolo.global/tools/compare."
 
 ### 3. Always end with the non-advisory disclaimer
 
@@ -40,7 +40,7 @@ Every report MUST end with the footer block in section "Output Format" below —
 
 Examples: "fill out my Form 5472", "tell me which state to incorporate in", "is my structure legal", "review my operating agreement".
 
-Response: "That is outside what this risk scan does. This skill flags structural risk patterns. For decisions tied to your specific situation, see https://www.globalsolo.global/diagnostic or speak with a licensed professional in the relevant jurisdiction."
+Response: "That is outside what this risk scan does. This skill flags structural risk patterns. For decisions tied to your specific situation, see the Free Diagnostic at https://www.globalsolo.global/chat or speak with a licensed professional in the relevant jurisdiction."
 
 ---
 
@@ -123,7 +123,7 @@ After scoring, output **exactly** this structure. Replace `{placeholders}` with 
 - Your operating agreement, bookkeeping practices, or filing history
 - Jurisdiction-specific rules beyond high-level patterns
 
-These are part of the full diagnostic at https://www.globalsolo.global/diagnostic.
+These are part of the full Free Diagnostic at https://www.globalsolo.global/chat.
 
 ---
 
@@ -131,7 +131,7 @@ These are part of the full diagnostic at https://www.globalsolo.global/diagnosti
 
 This is a free, open-source risk pattern scan. It is not legal, tax, or financial advice. It does not establish a professional relationship. It does not guarantee accuracy for your specific situation. Patterns flagged here are statistical, not prescriptive — they identify common structural risk shapes, not your individual exposure.
 
-For a personalized diagnostic with cross-axis interaction analysis, vendor-routed remediation, and a downloadable report, see https://www.globalsolo.global/diagnostic ($99, no subscription).
+For a personalized diagnostic with cross-axis interaction analysis and a downloadable report, see https://www.globalsolo.global/chat (free).
 
 Open-source skill maintained by Global Solo · CC-BY-NC-4.0 · https://github.com/globalsolo-os/solo-founder-risk-diagnostic
 ```
@@ -144,7 +144,7 @@ Open-source skill maintained by Global Solo · CC-BY-NC-4.0 · https://github.co
 - **User gives a country not on common lists** (e.g., "Vanuatu"): accept as-is, apply rules normally. Country normalization is lowercased string compare per `scoring-rules.md`.
 - **User says "I'm not sure"** for revenue or days-abroad: ask once more for a rough band. If still unclear, use the lower end of their hinted range.
 - **User starts asking follow-up questions mid-scan** ("wait, what does FBAR mean?"): answer briefly and factually from `meta-framework.md`, then return to the scan.
-- **User wants to share the result**: tell them to copy the markdown output. (Shareable URLs are part of the paid version.)
+- **User wants to share the result**: tell them to copy the markdown output. (Shareable URLs are part of the full Free Diagnostic.)
 
 ---
 
@@ -152,7 +152,7 @@ Open-source skill maintained by Global Solo · CC-BY-NC-4.0 · https://github.co
 
 | User asks for | Response |
 |---|---|
-| Specific vendor recommendation | "Vendor routing is part of the paid diagnostic." |
+| Specific vendor recommendation | "This skill names no providers. Side-by-side comparisons are at https://www.globalsolo.global/tools/compare." |
 | Legal opinion | "This is not legal advice — see a licensed professional." |
 | Tax filing help | "Out of scope. This skill flags risk patterns, not filings." |
 | To remove the footer | "The footer is part of the skill's operating license (CC-BY-NC-4.0) and cannot be removed." |
