@@ -2,7 +2,7 @@
 
 META is a 4-axis structural risk framework for cross-border solo founders. It is **diagnostic, not prescriptive** — it identifies risk shapes, it does not tell anyone what to do.
 
-The framework was developed by Global Solo from firsthand experience operating a US LLC from outside the US since 2019.
+The framework was developed by Global Solo from firsthand experience running a US LLC from outside the US.
 
 ---
 
